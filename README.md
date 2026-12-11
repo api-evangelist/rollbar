@@ -119,14 +119,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Rollbar Agentic Access](https://apis.io/agentic-access/rollbar/rollbar-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (44)
 
 The data models the API reads and writes.
 
+- [AccessTokenListResponse](https://apis.io/schemas/rollbar/rollbar-access-token-list-response/)
+- [AccessTokenResponse](https://apis.io/schemas/rollbar/rollbar-access-token-response/)
+- [CreateAccessTokenRequest](https://apis.io/schemas/rollbar/rollbar-create-access-token-request/)
+- [CreateDeployRequest](https://apis.io/schemas/rollbar/rollbar-create-deploy-request/)
+- [CreateDeployResponse](https://apis.io/schemas/rollbar/rollbar-create-deploy-response/)
+- [CreateInviteRequest](https://apis.io/schemas/rollbar/rollbar-create-invite-request/)
+- [CreateItemRequest](https://apis.io/schemas/rollbar/rollbar-create-item-request/)
+- [CreateProjectRequest](https://apis.io/schemas/rollbar/rollbar-create-project-request/)
+- [CreateRqlJobRequest](https://apis.io/schemas/rollbar/rollbar-create-rql-job-request/)
+- [CreateTeamRequest](https://apis.io/schemas/rollbar/rollbar-create-team-request/)
+- [CreateWebhookRuleRequest](https://apis.io/schemas/rollbar/rollbar-create-webhook-rule-request/)
 - [Rollbar Deploy](https://apis.io/schemas/rollbar/rollbar-deploy/)
+- [DeployListResponse](https://apis.io/schemas/rollbar/rollbar-deploy-list-response/)
+- [DeployResponse](https://apis.io/schemas/rollbar/rollbar-deploy-response/)
+- [InviteListResponse](https://apis.io/schemas/rollbar/rollbar-invite-list-response/)
+- [InviteResponse](https://apis.io/schemas/rollbar/rollbar-invite-response/)
 - [Rollbar Item](https://apis.io/schemas/rollbar/rollbar-item/)
+- [ItemListResponse](https://apis.io/schemas/rollbar/rollbar-item-list-response/)
+- [ItemResponse](https://apis.io/schemas/rollbar/rollbar-item-response/)
+- [ItemsMetricsRequest](https://apis.io/schemas/rollbar/rollbar-items-metrics-request/)
+- [MetricsResponse](https://apis.io/schemas/rollbar/rollbar-metrics-response/)
 - [Rollbar Occurrence](https://apis.io/schemas/rollbar/rollbar-occurrence/)
-- [Rollbar Webhook Payload](https://apis.io/schemas/rollbar/rollbar-webhook-payload/)
+- [OccurrenceListResponse](https://apis.io/schemas/rollbar/rollbar-occurrence-list-response/)
+- [OccurrenceResponse](https://apis.io/schemas/rollbar/rollbar-occurrence-response/)
+- [OccurrencesMetricsRequest](https://apis.io/schemas/rollbar/rollbar-occurrences-metrics-request/)
+- …and 19 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -184,6 +206,25 @@ Postman and Open Collection request collections.
 - [Rollbar Deployment Access Tokens Occurrences API](https://apis.io/collections/rollbar/postman-rollbar-occurrences-api/)
 - …and 7 more published on APIs.io
 
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Rollbar Access Tokens Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-access-tokens-api-phrasing-overlay/)
+- [Rollbar Deploys Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-deploys-api-phrasing-overlay/)
+- [Rollbar Invites Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-invites-api-phrasing-overlay/)
+- [Rollbar Items Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-items-api-phrasing-overlay/)
+- [Rollbar Items Metrics Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-items-metrics-api-phrasing-overlay/)
+- [Rollbar Notifications Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-notifications-api-phrasing-overlay/)
+- [Rollbar Occurrences Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-occurrences-api-phrasing-overlay/)
+- [Rollbar Occurrences Metrics Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-occurrences-metrics-api-phrasing-overlay/)
+- [Rollbar Projects Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-projects-api-phrasing-overlay/)
+- [Rollbar Resolution Time Metrics Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-resolution-time-metrics-api-phrasing-overlay/)
+- [Rollbar Rql Jobs Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-rql-jobs-api-phrasing-overlay/)
+- [Rollbar Source Maps Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-source-maps-api-phrasing-overlay/)
+- [Rollbar Teams Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-teams-api-phrasing-overlay/)
+- [Rollbar Users Api Phrasing Overlay](https://apis.io/overlays/rollbar/rollbar-users-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -223,27 +264,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://rollbar.com/)
 - [Documentation](https://docs.rollbar.com/)
+- [Getting started](https://docs.rollbar.com/docs/getting-started)
 - [Pricing](https://rollbar.com/pricing/)
 - [Support](https://rollbar.com/support/)
 - [Blog](https://rollbar.com/blog/feed/)
+- [Security](https://rollbar.com/factory/security)
 - [Terms of service](https://rollbar.com/terms/)
 - [Privacy policy](https://rollbar.com/privacy/)
 - [GitHub](https://github.com/rollbar)
+- [Status](https://status.rollbar.com/)
 
 ## API Evangelist rating
 
-**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 61.0 |
+| Contract quality | 64.4 |
 | Contract governance | 13.6 |
-| Operational transparency | 13.2 |
-| Developer ergonomics | 34.5 |
-| Access clarity | 39.5 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 39.3 |
+| Access clarity | 70.2 |
 
-**Agent readiness 30.8** — agent-ready
+**Agent readiness 30.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -256,7 +300,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -268,8 +312,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rollbar/](https://apis.io/providers/rollbar/).
 
