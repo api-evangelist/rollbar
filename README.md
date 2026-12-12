@@ -265,6 +265,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://rollbar.com/)
 - [Documentation](https://docs.rollbar.com/)
 - [Getting started](https://docs.rollbar.com/docs/getting-started)
+- [API reference](https://docs.rollbar.com/reference)
 - [Pricing](https://rollbar.com/pricing/)
 - [Support](https://rollbar.com/support/)
 - [Blog](https://rollbar.com/blog/feed/)
